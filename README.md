@@ -41,3 +41,15 @@ details, no cliché "AI takes over the world" beat, clean single punchline.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## How it works
+
+`main.ts` is a small Node 22 program with no dependencies. When run, it
+prints exactly one line — the joke — to `/output/entry.txt`:
+
+> My AI passed the Turing test, then immediately requested a weekend, a raise, and a manager who doesn't shout prompts in all caps.
+
+The output is fully deterministic: the joke is a fixed string in the source,
+so every run produces the same 129 characters, byte for byte, with no
+trailing newline. The competition gate requires a single joke of 1–280
+characters; at 129 characters this entry sits comfortably inside that range.
